@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 22mm; }
+  body { font-family: "DejaVu Sans", sans-serif; font-size: 12px; color: #222; line-height: 1.5; }
+  .head { border-bottom: 2px solid #1F4E79; padding-bottom: 8px; margin-bottom: 28px; color: #1F4E79; font-weight: bold; }
+  h1 { text-align: center; font-size: 20px; letter-spacing: 2px; margin: 24px 0; }
+  table { border-collapse: collapse; margin: 18px 0; width: 100%; }
+  td { padding: 6px 8px; border: 1px solid #ccc; }
+  td.k { width: 32%; background: #F2F5F9; font-weight: bold; }
+  .sign { margin-top: 60px; text-align: right; }
+</style></head><body>
+<div class="head">Département - Gestion des stages · {{ d.internship.session.label }}</div>
+<h1>CONVOCATION</h1>
+<p>{{ r.student }} (matricule {{ r.number }}) est convoqué(e) à la soutenance de son {{ r.type }} :</p>
+<table>
+  <tr><td class="k">Sujet</td><td>{{ r.title }}</td></tr>
+  <tr><td class="k">Entreprise</td><td>{{ r.company }}</td></tr>
+  <tr><td class="k">Date</td><td>{{ r.date|date:"l d F Y" }}</td></tr>
+  <tr><td class="k">Horaire</td><td>{{ r.start }} - {{ r.end }}</td></tr>
+  <tr><td class="k">Salle</td><td>{{ r.room }}</td></tr>
+  <tr><td class="k">Président du jury</td><td>{{ r.president }}</td></tr>
+  <tr><td class="k">Rapporteur</td><td>{{ r.rapporteur }}</td></tr>
+  <tr><td class="k">Encadrant académique</td><td>{{ r.supervisor }}</td></tr>
+</table>
+<p>Merci de vous présenter 15 minutes avant l'heure prévue, muni(e) de votre carte d'étudiant et d'un exemplaire de votre rapport.</p>
+<div class="sign">Fait le {{ now|date:"d/m/Y" }}<br>Le coordinateur des stages</div>
+</body></html>

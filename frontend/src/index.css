@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+}
+
+/* FullCalendar inherits Mantine colors so it works in light and dark mode. */
+.calendar-wrap {
+  --fc-border-color: var(--mantine-color-default-border);
+  --fc-page-bg-color: var(--mantine-color-body);
+  --fc-neutral-bg-color: var(--mantine-color-default-hover);
+  --fc-today-bg-color: var(--mantine-color-blue-light);
+  --fc-button-bg-color: var(--mantine-color-blue-filled);
+  --fc-button-border-color: var(--mantine-color-blue-filled);
+  --fc-button-hover-bg-color: var(--mantine-color-blue-filled-hover);
+  --fc-button-hover-border-color: var(--mantine-color-blue-filled-hover);
+  --fc-button-active-bg-color: var(--mantine-color-blue-9);
+  --fc-button-active-border-color: var(--mantine-color-blue-9);
+  font-size: 13px;
+}
+.calendar-wrap .fc-toolbar-title {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+}
+.calendar-wrap .fc-event {
+  cursor: pointer;
+  font-size: 12px;
+}
+@media (max-width: 48em) {
+  .calendar-wrap .fc-header-toolbar {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

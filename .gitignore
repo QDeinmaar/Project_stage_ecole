@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+backend/media/
+backend/backups/
+node_modules/
+frontend/dist/
+.DS_Store
+backend/sent_emails/
+*.tsbuildinfo
+backend/staticfiles/
+.pytest_cache/
+*.log

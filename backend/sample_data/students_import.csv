@@ -1,0 +1,6 @@
+student_number;first_name;last_name;email;level;department;program
+E2026101;Imane;Berrada;imane.berrada@demo.local;PFE;GI;Génie Logiciel
+E2026102;Hamza;Ouali;hamza.ouali@demo.local;PFE;GI;Génie Logiciel
+E2026103;Salma;Kettani;salma.kettani@demo.local;PFA;GD;Data Science
+E2026104;Mehdi;Tazi;mehdi.tazi@demo.local;PFE;GD;Big Data
+E2026105;Nour;Lahlou;nour.lahlou@demo.local;PFA;XX;Inconnu
